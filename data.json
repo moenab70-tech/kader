@@ -1,0 +1,185 @@
+{
+  "updated_at": "2026-12-13T08:00:00+03:00",
+  "projects": [
+    {
+      "id": "P-001",
+      "token": "a8f3k2",
+      "title": "فيديو اليوم الوطني",
+      "requester": "وحدة الإعلام",
+      "requester_email": "studio@example.org",
+      "type": "موشن جرافيك",
+      "status": "قيد التنفيذ",
+      "priority": "عالية",
+      "start_date": "2026-12-01",
+      "due_date": "2026-12-20",
+      "current_version": "V2",
+      "notes": "نسخة تجريبية لمتابعة الإنتاج.",
+      "revisions": [
+        {
+          "version": "V1",
+          "date": "2026-12-08",
+          "requested_by": "وحدة الإعلام",
+          "items": [
+            {
+              "timecode": "00:35",
+              "change": "تغيير الخط",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تعديل لون الشعار",
+              "status": "باقي"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "مواد خام (رابط توضيحي)",
+          "url": "https://example.org",
+          "added": "2026-12-02",
+          "from": "وحدة الإعلام"
+        }
+      ]
+    },
+    {
+      "id": "P-002",
+      "token": "bx82m4",
+      "title": "هوية الملتقى السنوي",
+      "requester": "فريق الفعاليات",
+      "requester_email": "studio@example.org",
+      "type": "موشن جرافيك",
+      "status": "تعديلات",
+      "priority": "عالية",
+      "start_date": "2026-12-01",
+      "due_date": "2026-12-16",
+      "current_version": "V2",
+      "notes": "نسخة تجريبية لمتابعة الإنتاج.",
+      "revisions": [
+        {
+          "version": "V1",
+          "date": "2026-12-08",
+          "requested_by": "فريق الفعاليات",
+          "items": [
+            {
+              "timecode": "00:35",
+              "change": "تغيير الخط",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تعديل لون الشعار",
+              "status": "باقي"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "مواد خام (رابط توضيحي)",
+          "url": "https://example.org",
+          "added": "2026-12-02",
+          "from": "فريق الفعاليات"
+        }
+      ]
+    },
+    {
+      "id": "P-003",
+      "token": "td9q31",
+      "title": "حكاية من الميدان",
+      "requester": "وحدة الإعلام",
+      "requester_email": "studio@example.org",
+      "type": "فيلم قصير",
+      "status": "بانتظار ملاحظات",
+      "priority": "عادية",
+      "start_date": "2026-12-01",
+      "due_date": "2026-12-22",
+      "current_version": "V2",
+      "notes": "نسخة تجريبية لمتابعة الإنتاج.",
+      "revisions": [
+        {
+          "version": "V1",
+          "date": "2026-12-08",
+          "requested_by": "وحدة الإعلام",
+          "items": [
+            {
+              "timecode": "00:35",
+              "change": "تغيير الخط",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تعديل لون الشعار",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "مواد خام (رابط توضيحي)",
+          "url": "https://example.org",
+          "added": "2026-12-02",
+          "from": "وحدة الإعلام"
+        }
+      ]
+    },
+    {
+      "id": "P-004",
+      "token": "kg61cb",
+      "title": "مقدمة التقرير المرئي",
+      "requester": "فريق التواصل",
+      "requester_email": "studio@example.org",
+      "type": "موشن جرافيك",
+      "status": "مسلّم",
+      "priority": "عادية",
+      "start_date": "2026-12-01",
+      "due_date": "2026-12-10",
+      "current_version": "V2",
+      "notes": "نسخة تجريبية لمتابعة الإنتاج.",
+      "revisions": [
+        {
+          "version": "V1",
+          "date": "2026-12-08",
+          "requested_by": "فريق التواصل",
+          "items": [
+            {
+              "timecode": "00:35",
+              "change": "تغيير الخط",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تعديل لون الشعار",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "مواد خام (رابط توضيحي)",
+          "url": "https://example.org",
+          "added": "2026-12-02",
+          "from": "فريق التواصل"
+        }
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "بيغ باك باني",
+      "year": "2008",
+      "category": "تحريك",
+      "youtube_url": "https://www.youtube.com/watch?v=YE7VzlLtp-4",
+      "thumbnail": ""
+    },
+    {
+      "title": "دموع الفولاذ",
+      "year": "2012",
+      "category": "فيلم قصير",
+      "youtube_url": "https://www.youtube.com/watch?v=R6MlUcmOul8",
+      "thumbnail": ""
+    }
+  ]
+}
