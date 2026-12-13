@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:54:06+03:00",
+  "updated_at": "2026-12-13T11:05:03+03:00",
   "projects": [
     {
       "id": "P-2026-001",
@@ -7,14 +7,27 @@
       "title": "السدود حول المملكة",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "مونتاج",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
       "current_version": "بعد التعديل",
-      "notes": "",
-      "revisions": [],
+      "notes": "سُجّل التعليق المعتمد وضُبط توقيت النصوص الظاهرة ليتوافق معه.",
+      "revisions": [
+        {
+          "version": "النص المحدث",
+          "date": "2026-02-01",
+          "requested_by": "منصور العنزي",
+          "items": [
+            {
+              "timecode": "",
+              "change": "تصحيح الأرقام والبيانات الفنية في نص التعليق الصوتي.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "بعد التعديل",
@@ -30,14 +43,27 @@
       "title": "ورشة إدارة الرسوبيات في السدود",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
       "current_version": "النسخة المحدثة",
-      "notes": "",
-      "revisions": [],
+      "notes": "للفيديو نسخة مخصصة للتواصل الاجتماعي.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "تحديث صياغة إجمالي كمية الرسوبيات المزالة لعام ٢٠٢٥ إلى 10,871,257.72 متر مكعب.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "النسخة المحدثة",
@@ -53,14 +79,27 @@
       "title": "أسبوع المياه السعودي",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "نسخة مراجعة",
-      "notes": "",
-      "revisions": [],
+      "current_version": "النسخة النهائية",
+      "notes": "أُرسلت نسخة للاعتماد في ٢٦ يونيو، والرابط المحفوظ هنا لنسخة مراجعة سابقة.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "2026-06-25",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "تنفيذ ملاحظات النسخة السابقة؛ لم تفصّلها المراسلة.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "نسخة مراجعة",
@@ -76,13 +115,13 @@
       "title": "الحقول الإرشادية – الفاو",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "موشن جرافيك",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "نفس فيديو كود الري حسب تأكيد المنتج",
-      "notes": "",
+      "current_version": "",
+      "notes": "أكّد المنتج أن فيديو الحقول الإرشادية وفيديو كود الري يشتركان في الرابط.",
       "revisions": [],
       "links": [
         {
@@ -99,14 +138,39 @@
       "title": "آلية التقديم على خدمات المؤسسة عبر منصة نما",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "مونتاج",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "النسخة المحدثة",
-      "notes": "",
-      "revisions": [],
+      "current_version": "V2",
+      "notes": "كان ٩ يوليو موعدًا متوقعًا للنسخة الأولية، وطُلبت مراجعة الإخراج الجديد في ٢٩ يوليو.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "2026-07-09",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "تنفيذ تعديلات النسخة الأولية وفق المراسلة.",
+              "status": "تم"
+            }
+          ]
+        },
+        {
+          "version": "النسخة الأولية للإخراج الجديد",
+          "date": "2026-07-29",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "إعادة إخراج الفيديو وفق الهوية البصرية مع المحافظة على ترتيب المشاهد.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "النسخة المحدثة",
@@ -122,13 +186,13 @@
       "title": "أثر تطبيق كود ممارسات الري",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "موشن جرافيك",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
       "current_version": "النسخة النهائية",
-      "notes": "",
+      "notes": "تسمي رسالة ١٣ أكتوبر الملف المرتبط «كود الري النسخة النهائية».",
       "revisions": [],
       "links": [
         {
@@ -145,14 +209,42 @@
       "title": "مشروع e-ReWater – ورشة بناء القدرات",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "مونتاج",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "نسخة مرفوعة للاعتماد",
-      "notes": "",
-      "revisions": [],
+      "current_version": "النسخة النهائية",
+      "notes": "طُلب اعتماد نسخة ٩ سبتمبر بعد تحديث مشاهد رحلة المشروع وورشة بناء القدرات.",
+      "revisions": [
+        {
+          "version": "النسخة الأولية",
+          "date": "2026-09-07",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "دمج أول مشهدين وتحديث العنوان إلى «التعاون الدولي لإعادة استخدام المياه بالذكاء الاصطناعي».",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تثبيت شعار عام الذكاء الاصطناعي المفرّغ طوال الفيديو.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "بدء التسلسل من توقيع مذكرة التفاهم في مايو ٢٠٢٤ وتحديث عنوان المشهد وتنسيقه.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تحديث مشهد ورشة بناء القدرات بمعلومات التغريدات والتقرير.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "نسخة مرفوعة للاعتماد",
@@ -168,13 +260,13 @@
       "title": "اليوم الوطني – عرض الشاشة",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "عرض الشاشة",
-      "notes": "",
+      "current_version": "",
+      "notes": "نسخة العرض على الشاشة أثناء احتفال اليوم الوطني.",
       "revisions": [],
       "links": [
         {
@@ -191,14 +283,37 @@
       "title": "اليوم الوطني – تغطية احتفال الفرع الرئيسي",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "تغطية",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "نسخة السوشل",
-      "notes": "",
-      "revisions": [],
+      "current_version": "",
+      "notes": "نسخة السوشل لتغطية احتفال الفرع الرئيسي.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "إضافة لمحة من السامري والعرض التاريخي.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "إضافة لقطات الشاشة والبوابات والوقوف عند الآيس كريم.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "حذف اللقطات التي طلب رئيس المؤسسة إزالتها.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "نسخة السوشل",
@@ -214,13 +329,13 @@
       "title": "اليوم الوطني – احتفال فرع الأفلاج",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "تغطية",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "تغطية فرع الأفلاج",
-      "notes": "",
+      "current_version": "",
+      "notes": "فيديو احتفال فرع الأفلاج باليوم الوطني.",
       "revisions": [],
       "links": [
         {
@@ -237,13 +352,13 @@
       "title": "مهرجان اللومي الحساوي",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
-      "priority": "",
+      "type": "",
+      "status": "بانتظار ملاحظات",
+      "priority": "عالية",
       "start_date": "",
       "due_date": "",
-      "current_version": "فيديو المشاركة",
-      "notes": "",
+      "current_version": "",
+      "notes": "أُرسلت نسخة المشاركة في ١٧ أغسطس لطلب الملاحظات قبل الاعتماد.",
       "revisions": [],
       "links": [
         {
@@ -260,13 +375,13 @@
       "title": "القرآن الكريم للورش",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "فيديو الورش",
-      "notes": "",
+      "current_version": "",
+      "notes": "فيديو القرآن الكريم المستخدم في الورش.",
       "revisions": [],
       "links": [
         {
@@ -283,13 +398,13 @@
       "title": "النشيد الوطني للورش – السلام الملكي",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "فيديو السلام الملكي",
-      "notes": "",
+      "current_version": "",
+      "notes": "أُرسل فيديو السلام الملكي لوضحى اليوسف في ٢٠٢٥ وأكّد المنتج مطابقته لبند الورش.",
       "revisions": [],
       "links": [
         {
@@ -306,14 +421,32 @@
       "title": "تحديث عرض رئيس المؤسسة",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "مونتاج",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
-      "due_date": "",
+      "due_date": "2026-10-28",
       "current_version": "النسخة المحدثة",
-      "notes": "",
-      "revisions": [],
+      "notes": "أُرسلت النسخة المحدثة للمراجعة بنهاية يوم ٢٨ أكتوبر.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "2026-10-28",
+          "requested_by": "رئيس المؤسسة",
+          "items": [
+            {
+              "timecode": "",
+              "change": "إضافة لقطات المشاريع الحديثة المتاحة.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تحديث خريطة الجهات والأدوار في قطاع المياه.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "النسخة المحدثة",
@@ -327,16 +460,49 @@
       "id": "P-2026-015",
       "token": "MtX_pPy2clhsWDQJbC4YAg",
       "title": "تشغيل وصيانة سدود منطقة مكة المكرمة",
-      "requester": "",
+      "requester": "إدارة تشغيل وصيانة السدود بالقطاع الغربي",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "مونتاج",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "نسخة مراجعة",
-      "notes": "",
-      "revisions": [],
+      "current_version": "النسخة المحدثة",
+      "notes": "أُرسلت نسخة ١٣ أكتوبر للمراجعة بعد تنفيذ ملاحظات المهندس.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "2026-10-13",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "إضافة اسم عقد تشغيل وصيانة سدود منطقة مكة المكرمة (المجموعة الثانية).",
+              "status": "تم"
+            },
+            {
+              "timecode": "00:28",
+              "change": "استبدال «المويه» بـ«شمال الطائف».",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "إضافة مواقع إزالة الرسوبيات الثلاثة وإجمالي الكمية ٢٢٬٦٥٠ م³.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "توضيح أن الإنجازات تحققت خلال أول ٣٠ يومًا من العقد.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تحديث الخاتمة لإبراز استمرار العمل على تحسين الأصول.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": [
         {
           "label": "نسخة مراجعة",
@@ -352,13 +518,13 @@
       "title": "اكتمال المنظومة التقنية",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "تحديث ٢٠٢٦",
-      "notes": "",
+      "current_version": "النسخة المحدثة",
+      "notes": "جُهّزت نسخة ٢٠٢٦ لإبداء المرئيات بعد التحديث.",
       "revisions": [],
       "links": [
         {
@@ -373,16 +539,44 @@
       "id": "P-2026-017",
       "token": "JMGt6wqEk3TaOakb3nei0A",
       "title": "بصمة إنجاز ونمو",
-      "requester": "",
+      "requester": "إدارة الاتصال المؤسسي",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "تقرير",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "",
-      "notes": "النسخة المعدّلة مرفقة ببريد ٢٢ نوفمبر ٢٠٢٦",
-      "revisions": [],
+      "current_version": "النسخة المعدّلة",
+      "notes": "أُرسلت نسخة معدّلة كمرفق إلى وضحى اليوسف في ٢٢ نوفمبر.",
+      "revisions": [
+        {
+          "version": "النسخة المحدثة",
+          "date": "2026-11-19",
+          "requested_by": "",
+          "items": [
+            {
+              "timecode": "",
+              "change": "تحديث اسم المبادرة إلى «بصمة إنجاز ونمو».",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "تصنيف المنجزات المحلية والدولية.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "إضافة الاعتمادات الدولية لعبدالرحمن الثميري ووضحى الرشيدي.",
+              "status": "تم"
+            },
+            {
+              "timecode": "",
+              "change": "توحيد عرض الصور والشهادات.",
+              "status": "تم"
+            }
+          ]
+        }
+      ],
       "links": []
     },
     {
@@ -391,13 +585,13 @@
       "title": "تقرير أمطار وسدود المدينة المنورة",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "تقرير",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "تقرير ديسمبر",
-      "notes": "",
+      "current_version": "",
+      "notes": "يغطي التقرير الحالة المطرية بالمدينة المنورة من ٢٩ نوفمبر إلى ٢ ديسمبر.",
       "revisions": [],
       "links": [
         {
@@ -414,13 +608,13 @@
       "title": "تقرير أمطار وسدود الباحة",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "تقرير",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "تقرير نوفمبر",
-      "notes": "",
+      "current_version": "",
+      "notes": "يعرض التقرير إحصاءات أمطار وسيول الباحة في نوفمبر ٢٠٢٦.",
       "revisions": [],
       "links": [
         {
@@ -437,13 +631,13 @@
       "title": "تقرير أمطار وسدود الرياض",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "تقرير",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "تقرير نوفمبر",
-      "notes": "",
+      "current_version": "",
+      "notes": "تقرير أمطار وسدود الرياض لشهر نوفمبر ٢٠٢٦.",
       "revisions": [],
       "links": [
         {
@@ -460,13 +654,13 @@
       "title": "سد صلبوخ",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
+      "type": "",
       "status": "",
       "priority": "",
       "start_date": "",
       "due_date": "",
       "current_version": "V2",
-      "notes": "",
+      "notes": "يحمل ملف فيديو سد صلبوخ رقم النسخة الثانية.",
       "revisions": [],
       "links": [
         {
@@ -483,13 +677,13 @@
       "title": "فيديو تطبيق بيرق",
       "requester": "",
       "requester_email": "",
-      "type": "فيديو",
-      "status": "",
+      "type": "",
+      "status": "بانتظار ملاحظات",
       "priority": "",
       "start_date": "",
       "due_date": "",
-      "current_version": "النسخة الأولى للمراجعة",
-      "notes": "",
+      "current_version": "النسخة الأولى",
+      "notes": "تصف المراسلة الفيديو بأنه نسخة أولى للمراجعة والتعديل.",
       "revisions": [],
       "links": [
         {
