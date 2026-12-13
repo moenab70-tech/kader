@@ -1,1 +1,67 @@
-*{box-sizing:border-box}body{margin:0;background:#111311;color:#eff1e9;font:16px/1.7 Tahoma,Arial,sans-serif}header{display:flex;gap:6vw;align-items:center;padding:12px 6%;border-bottom:1px solid #353932}.brand{font-size:30px}.brand i{color:#c1ed71;font-style:normal}nav{display:flex;gap:24px}a{color:#c2ee87;text-decoration:none}nav a{padding:8px 0;color:#aeb4ab}.active{color:#ceef8b;border-bottom:2px solid}main{max-width:1250px;margin:auto;padding:28px 5% 60px}.mast,article,.stat,.panel{border:1px solid #373c32;border-radius:14px;background:#1b1e1a}.mast{position:relative;isolation:isolate;overflow:hidden;padding:26px 32px;background:linear-gradient(105deg,#455436,#222920 56%,#20251d)}.mast small{color:#c8ed94}h1{font-size:clamp(30px,5vw,52px);margin:4px 0}.mast span,small,.meta{color:#bec4b8}.film{position:absolute;z-index:-1;left:8%;top:-60px;font:bold 170px/1.5 monospace;color:#a9cf6f55;transform:rotate(-15deg);border-block:12px dashed #98b87255;padding:0 30px}.stats,.grid{display:grid;gap:14px;margin:20px 0}.stats{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.stat,article,.panel{padding:20px}.stat strong{display:block;color:#cef28f;font:36px monospace}.tools,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row{justify-content:space-between}input,select{background:#232720;color:inherit;border:1px solid #454a40;border-radius:8px;padding:11px;font:inherit;max-width:100%}input{flex:1}.badge{display:inline-block;padding:2px 10px;border-radius:20px;background:#ffffff0a;color:var(--color);border:1px solid currentColor;font-size:13px}.meta{font-size:14px}article h3{margin:14px 0 3px}article footer{margin-top:18px;padding-top:12px;border-top:1px solid #393e34}.panel{margin:14px 0}progress{width:100%;accent-color:#bfe67c}img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}h2{margin:26px 0 12px}p{overflow-wrap:anywhere}a:hover{text-decoration:underline}:focus-visible{outline:3px solid #d3f79f}li{margin-block:8px}@media(max-width:600px){.stats{gap:6px}.stat{font-size:13px;padding:11px}.film{opacity:.4;left:-70px}header{gap:24px}nav{gap:10px}.tools>*{width:100%}.mast{padding:20px}}
+/* هوية المؤسسة العامة للري — الألوان مبدئية (src/config/brand.ts في sio-motion) إلى أن يصل دليل الهوية الرسمي */
+:root{
+  --bg:#07111F;
+  --panel:#0E1B2E;
+  --panel-2:#13243B;
+  --border:rgba(255,255,255,.12);
+  --text:#FFFFFF;
+  --muted:rgba(255,255,255,.70);
+  --accent:#C8A45D;      /* ذهبي */
+  --secondary:#3B82C4;   /* أزرق مؤسسي */
+  --track:rgba(255,255,255,.14);
+  --display:"Noto Kufi Arabic","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 var(--body);
+  background-image:radial-gradient(1200px 500px at 85% -10%,rgba(59,130,196,.18),transparent 60%)}
+header{display:flex;gap:5vw;align-items:center;justify-content:space-between;padding:10px 6%;border-bottom:1px solid var(--border);background:rgba(7,17,31,.85);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
+.brand{display:block;line-height:0}
+.brand img{height:76px;width:auto;display:block}
+nav{display:flex;gap:28px}
+a{color:var(--accent);text-decoration:none}
+nav a{padding:8px 0;color:var(--muted);font-family:var(--display);font-size:15px}
+nav a.active{color:var(--text);border-bottom:2px solid var(--accent)}
+main{max-width:1250px;margin:auto;padding:28px 5% 64px}
+.mast,article,.stat,.panel{border:1px solid var(--border);border-radius:14px;background:var(--panel)}
+.mast{position:relative;isolation:isolate;overflow:hidden;padding:28px 34px;
+  background:linear-gradient(110deg,#0F2A4A 0%,#0E1B2E 55%,#0B1626 100%);border-top:3px solid var(--accent)}
+.mast small{color:var(--accent);font-family:var(--display)}
+h1,h2,h3{font-family:var(--display);font-weight:700}
+h1{font-size:clamp(28px,4.6vw,48px);margin:6px 0;line-height:1.35}
+.mast span,small,.meta{color:var(--muted)}
+/* خطوط تدفق مائي هادئة في الخلفية — بعيدة عن النص */
+.film{position:absolute;z-index:-1;inset:auto -10% -40px auto;width:60%;height:140px;opacity:.35;
+  background:repeating-linear-gradient(170deg,transparent 0 18px,rgba(59,130,196,.55) 18px 20px,transparent 20px 38px)}
+.stats,.grid{display:grid;gap:14px;margin:20px 0}
+.stats{grid-template-columns:repeat(3,1fr)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.stat,article,.panel{padding:20px}
+.stat{border-inline-start:3px solid var(--secondary)}
+.stat strong{display:block;color:var(--accent);font:700 36px/1.3 var(--display)}
+.tools,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.row{justify-content:space-between}
+input,select{background:var(--panel-2);color:inherit;border:1px solid var(--border);border-radius:8px;padding:11px;font:inherit;max-width:100%}
+input{flex:1}
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;background:rgba(255,255,255,.04);color:var(--color);border:1px solid currentColor;font-size:13px}
+.meta{font-size:14px}
+article{transition:border-color .2s}
+article:hover{border-color:rgba(200,164,93,.45)}
+article h3{margin:14px 0 3px;font-size:18px}
+article footer{margin-top:18px;padding-top:12px;border-top:1px solid var(--border)}
+.panel{margin:14px 0}
+progress{width:100%;accent-color:var(--accent)}
+img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.poster{aspect-ratio:16/9;border-radius:8px;display:grid;place-items:center;background:linear-gradient(135deg,#0F2A4A,#13243B);border:1px solid var(--border);color:var(--accent);font-size:40px}
+.btn{display:inline-block;margin-top:10px;padding:7px 14px;border:1px solid var(--accent);border-radius:8px;color:var(--accent);font-family:var(--display);font-size:14px}
+.btn:hover{background:var(--accent);color:#07111F;text-decoration:none}
+h2{margin:28px 0 12px;font-size:22px}
+p{overflow-wrap:anywhere}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+li{margin-block:8px}
+@media(max-width:600px){
+  .stats{gap:6px}.stat{font-size:13px;padding:11px}.stat strong{font-size:26px}
+  header{gap:16px;padding:8px 5%}.brand img{height:58px}nav{gap:14px}
+  .tools>*{width:100%}.mast{padding:20px}
+}

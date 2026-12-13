@@ -1,7 +1,7 @@
 'use strict';
 const view = document.querySelector('#view');
 const states = ['جديد','قيد التنفيذ','بانتظار ملاحظات','تعديلات','مسلّم','متوقف'];
-const colors = ['#a9cafa','#cdf18f','#f1ce86','#d9acfc','#80dec8','#f2a6a6'];
+const colors = ['#8EC5FF','#3B82C4','#C8A45D','#E3B972','#6FCF97','#EB8A8A'];
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const badge = status => `<span class="badge" style="--color:${colors[states.indexOf(status)] || "#bec4b8"}">${escape(status || "غير موثقة")}</span>`;
 const options = values => values.map(v => `<option value="${escape(v)}">${escape(v)}</option>`).join('');
@@ -32,7 +32,10 @@ function validate(data) {
     }
     for (const l of p.links) requireFields(l,'label url added from');
   }
-  for (const w of data.portfolio) requireFields(w,'title year category youtube_url thumbnail');
+  for (const w of data.portfolio) {
+    requireFields(w,'title year category');
+    if (typeof (w.video_url ?? w.youtube_url) !== 'string') throw Error('تحقق من الحقل video_url في data.json.');
+  }
 }
 function dashboard(projects) {
   const active = projects.filter(p=> p.status && !['مسلّم','متوقف'].includes(p.status));
@@ -74,9 +77,14 @@ function portfolio(works) {
   const category=view.querySelector('select');
   function draw() {
     view.querySelector('.grid').innerHTML=works.filter(w=>!category.value || category.value===w.category).map(w=>{
-      const id=videoID(w.youtube_url);
-      const thumb=safeURL(w.thumbnail)?.href || (id && 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
-      return `<article>${thumb?`<img loading="lazy" alt="" src="${escape(thumb)}">`:''}<small>${escape(w.category)} · ${escape(w.year)}</small><h3>${escape(w.title)}</h3>${id?`<a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer">مشاهدة على يوتيوب ↗</a>`:'رابط الفيديو غير صالح'}</article>`;
+      const raw=w.video_url ?? w.youtube_url;
+      const link=safeURL(raw);
+      const id=videoID(raw);
+      const thumb=safeURL(w.thumbnail || '')?.href || (id && 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+      const host=link?link.hostname:'';
+      const where=id?'يوتيوب':/1drv\.ms|onedrive|sharepoint/i.test(host)?'OneDrive':'الرابط';
+      const media=thumb?`<img loading="lazy" alt="" src="${escape(thumb)}">`:'<div class="poster" aria-hidden="true">▶</div>';
+      return `<article>${media}<small>${escape(w.category)} · <bdi>${escape(w.year)}</bdi></small><h3>${escape(w.title)}</h3>${link?`<a class="btn" href="${escape(link.href)}" target="_blank" rel="noopener noreferrer">مشاهدة على ${where} ↗</a>`:'رابط الفيديو غير صالح'}</article>`;
     }).join('') || empty;
   }
   category.onchange=draw;
@@ -88,7 +96,7 @@ async function load() {
     if (!response.ok) throw Error('تعذّر تحميل ملف data.json ('+response.status+').');
     const data=await response.json();
     validate(data);
-    document.querySelector('#updated').textContent='آخر تحديث · '+new Intl.DateTimeFormat('ar-SA-u-ca-gregory',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Riyadh'}).format(new Date(data.updated_at))+' بتوقيت الرياض';
+    document.querySelector('#updated').textContent='آخر تحديث · '+new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Riyadh'}).format(new Date(data.updated_at))+' بتوقيت الرياض';
     switch(document.body.dataset.page) {
       case 'project': project(data.projects);break;
       case 'portfolio': portfolio(data.portfolio);break;
