@@ -3,7 +3,7 @@ const view = document.querySelector('#view');
 const states = ['جديد','قيد التنفيذ','بانتظار ملاحظات','تعديلات','مسلّم','متوقف'];
 const colors = ['#a9cafa','#cdf18f','#f1ce86','#d9acfc','#80dec8','#f2a6a6'];
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const badge = status => `<span class="badge" style="--color:${colors[states.indexOf(status)]}">${escape(status)}</span>`;
+const badge = status => `<span class="badge" style="--color:${colors[states.indexOf(status)] || "#bec4b8"}">${escape(status || "غير موثقة")}</span>`;
 const options = values => values.map(v => `<option value="${escape(v)}">${escape(v)}</option>`).join('');
 const unique = values => [...new Set(values)].sort((a,b)=>a.localeCompare(b,'ar'));
 const empty = '<p>لا توجد نتائج مطابقة.</p>';
@@ -24,7 +24,7 @@ function validate(data) {
   const tokens = new Set();
   for (const p of data.projects) {
     requireFields(p,'id token title requester requester_email type status priority start_date due_date current_version notes');
-    if (!p.token.trim() || tokens.has(p.token) || !states.includes(p.status)) throw Error('تحقق من حالة المشروع وتفرّد رمز الرابط في '+p.id);
+    if (!p.token.trim() || tokens.has(p.token) || (p.status && !states.includes(p.status))) throw Error('تحقق من حالة المشروع وتفرّد رمز الرابط في '+p.id);
     tokens.add(p.token);
     for (const r of p.revisions) {
       requireFields(r,'version date requested_by');
@@ -35,7 +35,7 @@ function validate(data) {
   for (const w of data.portfolio) requireFields(w,'title year category youtube_url thumbnail');
 }
 function dashboard(projects) {
-  const active = projects.filter(p=> !['مسلّم','متوقف'].includes(p.status));
+  const active = projects.filter(p=> p.status && !['مسلّم','متوقف'].includes(p.status));
   const now = new Date();
   const today = Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
   const soon = active.filter(p=>{
@@ -48,7 +48,7 @@ function dashboard(projects) {
   const [query,status,owner] = view.querySelectorAll('input,select');
   function draw() {
     const matches = projects.filter(p=>(!status.value || p.status===status.value) && (!owner.value || p.requester===owner.value) && [p.title,p.id,p.requester].join(' ').toLowerCase().includes(query.value.trim().toLowerCase()));
-    view.querySelector('.grid').innerHTML = matches.map(p=>`<article><div class="row">${badge(p.status)}<small dir="ltr">${escape(p.id)}</small></div><h3>${escape(p.title)}</h3><div class="meta">${escape(p.type)} · ${escape(p.requester)}</div><footer class="row"><small>التسليم <bdi>${escape(p.due_date)}</bdi></small><a href="project.html?t=${encodeURIComponent(p.token)}">تفاصيل المشروع ←</a></footer></article>`).join('') || empty;
+    view.querySelector('.grid').innerHTML = matches.map(p=>`<article><div class="row">${badge(p.status)}<small dir="ltr">${escape(p.id)}</small></div><h3>${escape(p.title)}</h3><div class="meta">${escape(p.type)} · ${escape(p.requester || "—")}</div><footer class="row"><small>التسليم <bdi>${escape(p.due_date || "—")}</bdi></small><a href="project.html?t=${encodeURIComponent(p.token)}">تفاصيل المشروع ←</a></footer></article>`).join('') || empty;
   }
   query.oninput = status.onchange = owner.onchange = draw;
   draw();
@@ -60,7 +60,7 @@ function project(projects) {
   document.querySelector('h1').textContent=p.title;
   const progress=[5,40,75,85,100,null][states.indexOf(p.status)];
   const revisions=[...p.revisions].sort((a,b)=>b.version.localeCompare(a.version,'en',{numeric:true}) || b.date.localeCompare(a.date));
-  view.innerHTML=`<div class="panel"><div class="row">${badge(p.status)}<small>${escape(p.id)}</small></div><p>${escape(p.requester)} · ${escape(p.type)} · الأولوية ${escape(p.priority)}</p><p>البدء <bdi>${escape(p.start_date)}</bdi>　 التسليم <bdi>${escape(p.due_date)}</bdi>　 النسخة <bdi>${escape(p.current_version)}</bdi></p><label>تقدم تقديري حسب الحالة ${progress===null?'• متوقف':progress+'٪'}<progress max="100" ${progress===null?'':'value="'+progress+'"'}></progress></label><p>${escape(p.notes)}</p></div><h2>سجل التعديلات</h2>${revisions.map(r=>`<article class="panel"><div class="row"><b>${escape(r.version)}</b><small>${escape(r.date)} · ${escape(r.requested_by)}</small></div><ul>${r.items.map(i=>`<li><bdi>${escape(i.timecode)}</bdi> ${escape(i.change)} · <strong>${escape(i.status)}</strong></li>`).join('')}</ul></article>`).join('') || '<p>لا توجد تعديلات مسجلة.</p>'}<h2>روابط المشروع</h2>${p.links.map(l=>`<div class="panel row">${safeURL(l.url)?`<a href="${escape(l.url)}" target="_blank" rel="noopener noreferrer">${escape(l.label)} ↗</a>`:escape(l.label)+' (رابط غير صالح)'}<small>${escape(l.added)} · ${escape(l.from)}</small></div>`).join('') || '<p>لا توجد روابط مضافة.</p>'}`;
+  view.innerHTML=`<div class="panel"><div class="row">${badge(p.status)}<small>${escape(p.id)}</small></div><p>${escape(p.requester || "—")} · ${escape(p.type)} · الأولوية ${escape(p.priority || "—")}</p><p>البدء <bdi>${escape(p.start_date || "—")}</bdi>　 التسليم <bdi>${escape(p.due_date || "—")}</bdi>　 النسخة <bdi>${escape(p.current_version || "—")}</bdi></p><label ${p.status ? "" : "hidden"}>تقدم تقديري حسب الحالة ${progress===null?'• متوقف':progress+'٪'}<progress max="100" ${progress===null?'':'value="'+progress+'"'}></progress></label><p>${escape(p.notes)}</p></div><h2>سجل التعديلات</h2>${revisions.map(r=>`<article class="panel"><div class="row"><b>${escape(r.version)}</b><small>${escape(r.date)} · ${escape(r.requested_by)}</small></div><ul>${r.items.map(i=>`<li><bdi>${escape(i.timecode)}</bdi> ${escape(i.change)} · <strong>${escape(i.status)}</strong></li>`).join('')}</ul></article>`).join('') || '<p>لا توجد تعديلات مسجلة.</p>'}<h2>روابط المشروع</h2>${p.links.map(l=>`<div class="panel row">${safeURL(l.url)?`<a href="${escape(l.url)}" target="_blank" rel="noopener noreferrer">${escape(l.label)} ↗</a>`:escape(l.label)+' (رابط غير صالح)'}<small>${escape(l.added)} · ${escape(l.from)}</small></div>`).join('') || '<p>لا توجد روابط مضافة.</p>'}`;
 }
 function videoID(raw) {
   const u=safeURL(raw);
